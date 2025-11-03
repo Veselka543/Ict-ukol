@@ -1,0 +1,3 @@
+Popis nové funkce > funkce.txt
+
+echo Popis nové funkce
